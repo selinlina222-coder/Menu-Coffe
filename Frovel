@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>قائمة الطعام - عروض وخصومات</title>
+  <style>
+    :root{--bg:#0f172a;--card:#0b1220;--accent:#ff6b6b;--muted:#9aa4b2;--white:#fff}
+    body{font-family: 'Segoe UI', Tahoma, Arial; background:linear-gradient(180deg,#071026 0%, #071a2b 100%); color:var(--white); margin:0; padding:24px; direction:rtl}
+    .container{max-width:900px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+    .logo{width:72px;height:72px;border-radius:12px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:800;color:#111}
+    h1{margin:0;font-size:22px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .item{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,0.04)}
+    .item:last-child{border-bottom:0}
+    .name{font-weight:700}
+    .price{color:var(--muted)}
+    .badge{background:linear-gradient(90deg,var(--accent),#ff9a9a);padding:6px 8px;border-radius:8px;color:#111;font-weight:700;font-size:13px}
+    .offers{margin-top:18px}
+    .offer{background:rgba(255,107,107,0.08);padding:12px;border-radius:10px;margin-bottom:10px;border-left:4px solid var(--accent)}
+    footer{margin-top:26px;color:var(--muted);font-size:13px;text-align:center}
+    .top-actions{display:flex;gap:8px;flex-wrap:wrap}
+    a.btn{display:inline-block;padding:8px 12px;border-radius:10px;background:#10243a;color:var(--white);text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,0.03)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">MH</div>
+      <div>
+        <h1>مطعم المدينة - القائمة والعروض</h1>
+        <p class="lead">تصفحي القائمة الحية مع أحدث التخفيضات والعروض الخاصة اليوم.</p>
+        <div class="top-actions" style="margin-top:8px">
+          <a class="btn" href="#menu">عرض القائمة</a>
+          <a class="btn" href="#offers">العروض الخاصة</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="offers" class="offers">
+      <div class="offer">
+        <strong>عرض اليوم:</strong> خصم 25% على كل الأطباق الرئيسية عند الطلب قبل الساعة 5 مساءً.
+      </div>
+      <div class="offer">
+        <strong>عرض العائلة:</strong> اطلب 3 أطباق واحصل على طبق مقبلات مجاني.
+      </div>
+    </section>
+
+    <section id="menu" class="cards" aria-label="Menu">
+      <div class="card">
+        <h3>الأطباق الرئيسية</h3>
+        <div class="item">
+          <div>
+            <div class="name">دجاج مشوي مع صلصة خاصة</div>
+            <div class="desc" style="color:var(--muted);font-size:13px">مقدم مع أرز وخضار موسمية</div>
+          </div>
+          <div class="price">₺120</div>
+        </div>
+
+        <div class="item">
+          <div>
+            <div class="name">ستيك لحم بقر</div>
+            <div class="desc" style="color:var(--muted);font-size:13px">قطعة ممتازة مشوية حسب الطلب</div>
+          </div>
+          <div class="price">₺180</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>الساندويشات و المقبلات</h3>
+        <div class="item">
+          <div>
+            <div class="name">ساندويش شاورما دجاج</div>
+            <div class="desc" style="color:var(--muted);font-size:13px">طازج مع صوص الثوم</div>
+          </div>
+          <div class="price">₺45</div>
+        </div>
+
+        <div class="item">
+          <div>
+            <div class="name">مقبلات مشكلة</div>
+            <div class="desc" style="color:var(--muted);font-size:13px">حمص، متبل، تبولة</div>
+          </div>
+          <div class="price">₺55</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>الحلويات والمشروبات</h3>
+        <div class="item">
+          <div>
+            <div class="name">كنافة</div>
+            <div class="desc" style="color:var(--muted);font-size:13px">كنافة بالقشطة</div>
+          </div>
+          <div class="price">₺40</div>
+        </div>
+
+        <div class="item">
+          <div>
+            <div class="name">قهوة تركية</div>
+            <div class="desc" style="color:var(--muted);font-size:13px">قهوة بالحلقوم</div>
+          </div>
+          <div class="price">₺20</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>تابعنا على Instagram @yourhandle</div>
+      <div style="margin-top:6px">آخر تحديث: <span id="updated">2025-12-04</span></div>
+    </footer>
+  </div>
+</body>
+</html>
